@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Telegram Simulator</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #fff;
+      color: #111;
+    }
+    header {
+      padding: 18px;
+      font-size: 22px;
+      font-weight: 700;
+      border-bottom: 1px solid #eee;
+    }
+    main { padding: 16px; }
+    .welcome {
+      padding: 24px 16px;
+      text-align: center;
+      border-radius: 18px;
+      background: #f2f2f7;
+    }
+    .welcome h2 { margin: 0 0 8px; }
+    .welcome p { color: #777; }
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-around;
+      padding: 12px 4px calc(12px + env(safe-area-inset-bottom));
+      background: #fff;
+      border-top: 1px solid #eee;
+    }
+    nav button {
+      border: 0;
+      background: transparent;
+      color: #2481cc;
+      font-size: 13px;
+      padding: 8px;
+    }
+  </style>
+</head>
+<body>
+  <header>Telegram</header>
+  <main>
+    <section class="welcome">
+      <h2>Добро пожаловать!</h2>
+      <p>Твой виртуальный мессенджер готовится к запуску.</p>
+    </section>
+  </main>
+  <nav>
+    <button>Чаты</button>
+    <button>Контакты</button>
+    <button>Настройки</button>
+  </nav>
+</body>
+</html>
